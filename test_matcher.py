@@ -5,6 +5,8 @@ from matcher import (
     score_level,
     score_outcomes,
     score_text_similarity,
+    rank_matches,
+    score_course_pair,
 )
 
 def test_score_level_exact_match():
